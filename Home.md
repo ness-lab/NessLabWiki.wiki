@@ -2,6 +2,10 @@
 The Ness Lab Wiki
 ---
 
+![dfr54fp-2f549fdc-4b3c-475d-8f14-7a32ac90b01b](https://github.com/ness-lab/NessLabWiki/assets/57898/428fa271-a21d-4cef-9935-dd4943346dd6)
+
+
+
   - [Chlamydomonas information and
     protocols](Chlamydomonas-information-and-protocols_11436157)
     - [Bold's carbenicillin plates](Bold's-carbenicillin-plates)

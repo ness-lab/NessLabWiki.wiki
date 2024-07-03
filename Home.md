@@ -204,6 +204,9 @@ The Ness Lab Wiki
       HPCnode1](File-Structure-of-HPCnode1_11436055)
 
     <!-- -->
+    - [Switching to Anaconda2024](Switching-to-Anaconda2024)
+
+    <!-- -->
 
     - [Getting started with Conda on
       HPCnode1](Getting-started-with-Conda-on-HPCnode1_50758860)

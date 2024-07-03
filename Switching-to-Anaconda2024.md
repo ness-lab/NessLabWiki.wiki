@@ -7,7 +7,7 @@
  - Make a copy of .bashr rc just in case    
 	`cp ~/.bashrc Original_bashrc`
 
- - Open ~/.bashrc with vi or a ssh text editor
+ - Open ~/.bashrc with vi or a ssh text editor    
 	`vi ~/.bashrc`
 
  - Delete this  block from bashrc.     

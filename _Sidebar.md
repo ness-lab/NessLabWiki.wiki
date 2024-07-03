@@ -1,5 +1,4 @@
  - Chlamy Tips
-      - YoLaTengo.   
 
  - Coding Tips.  
  - HpcnodeLife.  

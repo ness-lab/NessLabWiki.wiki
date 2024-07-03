@@ -1,21 +1,3 @@
----
-title: "TheNessLab : Intro to Awk"
----
-
-<div id="page">
-
-<div id="main" class="aui-page-panel">
-
-<div id="main-header">
-
-<div id="breadcrumb-section">
-
-1.  [TheNessLab](index.html)
-2.  [The Ness Lab Wiki](The-Ness-Lab-Wiki_11436042.html)
-3.  [Coding tips and tutorials](Coding-tips-and-tutorials_11436186.html)
-
-</div>
-
 # <span id="title-text"> TheNessLab : Intro to Awk </span>
 
 </div>

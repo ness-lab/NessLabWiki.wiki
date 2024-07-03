@@ -67,5 +67,5 @@ This will explicitly tell Conda that environments might be global or in HOME but
 ---
 
 You should be done. Feel free to use your old envs but I made a new one to avoid possible headaches 
-[See Getting started w Conda](/Getting-started-with-Conda-on-HPCnode1_50758860)
+[See Getting started w Conda](Getting-started-with-Conda-on-HPCnode1_50758860)
 

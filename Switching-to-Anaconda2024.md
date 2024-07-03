@@ -1,5 +1,5 @@
 ---
-## Alter BASHRC to remove old condo init 
+## Alter `~/.bashrc` to remove old condo init 
 
  - Log into your home ~/  folder on hpcnode1    
 `cd`

@@ -41,7 +41,7 @@ class="icon icon-section-closed" title="Show more info"></span></td>
 <td class="filename-column"><span
 class="aui-icon content-type-attachment-pdf" title="PDF File">PDF
 File</span> <a
-href="/download/attachments/41877621/6%20well%20plate%20template.pdf?api=v2"
+href="attachments/41877621/6%20well%20plate%20template.pdf?api=v2"
 class="filename" data-filename="6 well plate template.pdf"
 data-type="application/pdf" data-linked-resource-container-id="41877621"
 title="Download">6 well plate template.pdf</a></td>

@@ -1,33 +1,3 @@
----
-title: "TheNessLab : BIO481 marking scheme"
----
-
-<div id="page">
-
-<div id="main" class="aui-page-panel">
-
-<div id="main-header">
-
-<div id="breadcrumb-section">
-
-1.  [TheNessLab](index.html)
-2.  [The Ness Lab Wiki](The-Ness-Lab-Wiki_11436042.html)
-3.  [Teaching and Research
-    Students](Teaching-and-Research-Students_13697128.html)
-
-</div>
-
-# <span id="title-text"> TheNessLab : BIO481 marking scheme </span>
-
-</div>
-
-<div id="content" class="view">
-
-<div class="page-metadata">
-
-Created by <span class="author"> Robert Ness</span> on Oct 01, 2018
-
-</div>
 
 <div id="main-content" class="wiki-content group">
 

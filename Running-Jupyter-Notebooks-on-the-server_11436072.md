@@ -32,6 +32,10 @@ start a jupyter session by adding a couple of extra options
 
     jupyter-notebook --no-browser --notebook-dir="/"
 
+Alternatively to use jupyter lab (which has a better interface)
+
+    jupyter lab --no-browser --notebook-dir="/" 
+
 The first option `--no-browser` tells jupyter not to send the output to
 the browser on HPCNODE1 - which makes sense, because HPCNODE1 doesn't
 have a monitor or keyboard, let alone a browser! The second option

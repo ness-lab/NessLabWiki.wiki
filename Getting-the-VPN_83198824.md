@@ -1,24 +1,4 @@
----
-title: "TheNessLab : Getting the VPN"
----
-
-<div id="page">
-
-<div id="main" class="aui-page-panel">
-
-<div id="main-header">
-
-<div id="breadcrumb-section">
-
-1.  [TheNessLab](index.html)
-2.  [The Ness Lab Wiki](The-Ness-Lab-Wiki_11436042.html)
-3.  [HPCnode 1 Documentation](HPCnode-1-Documentation_11436057.html)
-
-</div>
-
 # <span id="title-text"> TheNessLab : Getting the VPN </span>
-
-</div>
 
 <div id="content" class="view">
 
